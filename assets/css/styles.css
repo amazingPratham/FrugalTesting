@@ -1,0 +1,20 @@
+:root{--bg:#f7f9fc;--card:#ffffff;--accent:#2b6df6;--muted:#666}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:#111}
+.container{max-width:900px;margin:24px auto;padding:20px}
+header h1{margin:0 0 8px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+label{font-size:14px}
+select{padding:6px 8px;border-radius:6px;border:1px solid #ddd}
+.btn{padding:8px 14px;border-radius:6px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hidden{display:none}
+#questionHeader{display:flex;justify-content:space-between;align-items:center;margin:16px 0}
+#questionBox{background:var(--card);padding:16px;border-radius:8px;border:1px solid #e6eefb}
+#optionsList{list-style:none;padding:0;margin:8px 0}
+#optionsList li{padding:10px;border-radius:6px;margin-bottom:8px;border:1px solid #eaeaea;background:#fff;cursor:pointer}
+#optionsList li.selected{border-color:var(--accent);background:rgba(43,109,246,0.06)}
+.nav{display:flex;gap:8px;margin-top:12px}
+#resultSection canvas{max-width:100%;height:auto}
+#detailList{margin-top:12px}
+@media (max-width:600px){.controls{flex-direction:column;align-items:stretch}}

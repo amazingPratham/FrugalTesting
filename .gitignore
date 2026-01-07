@@ -1,0 +1,6 @@
+/.idea
+/target
+/selenium/target
+/selenium/test-output
+node_modules
+*.log
